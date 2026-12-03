@@ -9,15 +9,19 @@ Commands, setups and fixes I use in development, written down once so I don't ha
 | Category | Note | What it covers |
 |---|---|---|
 | 💻 Local dev | [ngrok](local-dev/ngrok.md) | Open a local site such as `helpdesk.test` on a public https URL |
+| 🖥️ Server | [Move an app to a new domain](server/move-app-to-new-domain.md) | Point a pm2 + nginx app at a new domain with no downtime, then retire the old one |
 
 ## 📁 Structure
 
 ```text
-commands-and-instructions/
+dev-handbook/
 ├── README.md        # this page: the index of every note
 ├── TEMPLATE.md      # starting point for a new note
-└── local-dev/       # one folder per category
-    └── ngrok.md     # one file per topic
+├── local-dev/       # one folder per category
+│   └── ngrok.md     # one file per topic
+├── server/
+│   └── move-app-to-new-domain.md
+└── private/         # git-ignored: notes with real hostnames, paths or tokens
 ```
 
 ## ➕ Adding a note
